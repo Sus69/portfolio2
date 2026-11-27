@@ -1,0 +1,7 @@
+opencv-python>=4.10.0
+numpy>=2.0.0
+Pillow>=11.0.0
+imageio-ffmpeg>=0.6.0
+potracer>=0.0.4
+lxml>=5.0.0
+PyQt6>=6.7.0

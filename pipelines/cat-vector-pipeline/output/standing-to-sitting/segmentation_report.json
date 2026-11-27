@@ -1,0 +1,1915 @@
+{
+  "total_frames": 72,
+  "segmented_frames": 72,
+  "failed_frames": [],
+  "median_body_area": 127499,
+  "strong_threshold": 95,
+  "weak_threshold": 24,
+  "frames": [
+    {
+      "frame_number": 1,
+      "filename": "frame_0001.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129521,
+      "outline_area": 23969,
+      "foreground_area": 153490,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.76,
+        395.38
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 2,
+      "filename": "frame_0002.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129486,
+      "outline_area": 24017,
+      "foreground_area": 153503,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.77,
+        395.39
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 3,
+      "filename": "frame_0003.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129505,
+      "outline_area": 23993,
+      "foreground_area": 153498,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.77,
+        395.39
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 4,
+      "filename": "frame_0004.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129504,
+      "outline_area": 23998,
+      "foreground_area": 153502,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.75,
+        395.4
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 5,
+      "filename": "frame_0005.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129545,
+      "outline_area": 23914,
+      "foreground_area": 153459,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.78,
+        395.37
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 6,
+      "filename": "frame_0006.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129519,
+      "outline_area": 23966,
+      "foreground_area": 153485,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.76,
+        395.38
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 7,
+      "filename": "frame_0007.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129540,
+      "outline_area": 23930,
+      "foreground_area": 153470,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.76,
+        395.38
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 8,
+      "filename": "frame_0008.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129502,
+      "outline_area": 23962,
+      "foreground_area": 153464,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.76,
+        395.37
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 9,
+      "filename": "frame_0009.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129533,
+      "outline_area": 23923,
+      "foreground_area": 153456,
+      "bbox": [
+        143,
+        99,
+        807,
+        550
+      ],
+      "centroid": [
+        609.74,
+        395.38
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 10,
+      "filename": "frame_0010.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129491,
+      "outline_area": 23991,
+      "foreground_area": 153482,
+      "bbox": [
+        143,
+        99,
+        808,
+        550
+      ],
+      "centroid": [
+        609.72,
+        395.39
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 11,
+      "filename": "frame_0011.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129546,
+      "outline_area": 23953,
+      "foreground_area": 153499,
+      "bbox": [
+        143,
+        99,
+        808,
+        550
+      ],
+      "centroid": [
+        609.67,
+        395.43
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 12,
+      "filename": "frame_0012.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129208,
+      "outline_area": 24273,
+      "foreground_area": 153481,
+      "bbox": [
+        142,
+        99,
+        809,
+        550
+      ],
+      "centroid": [
+        609.54,
+        395.43
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 13,
+      "filename": "frame_0013.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129267,
+      "outline_area": 23920,
+      "foreground_area": 153187,
+      "bbox": [
+        141,
+        100,
+        811,
+        549
+      ],
+      "centroid": [
+        609.7,
+        395.64
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 14,
+      "filename": "frame_0014.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129274,
+      "outline_area": 24181,
+      "foreground_area": 153455,
+      "bbox": [
+        140,
+        101,
+        813,
+        548
+      ],
+      "centroid": [
+        610.65,
+        396.14
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 15,
+      "filename": "frame_0015.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 130028,
+      "outline_area": 23829,
+      "foreground_area": 153857,
+      "bbox": [
+        139,
+        102,
+        815,
+        547
+      ],
+      "centroid": [
+        612.34,
+        396.97
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 16,
+      "filename": "frame_0016.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 130520,
+      "outline_area": 24290,
+      "foreground_area": 154810,
+      "bbox": [
+        137,
+        104,
+        820,
+        545
+      ],
+      "centroid": [
+        614.25,
+        398.17
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 17,
+      "filename": "frame_0017.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 131053,
+      "outline_area": 24330,
+      "foreground_area": 155383,
+      "bbox": [
+        135,
+        105,
+        824,
+        544
+      ],
+      "centroid": [
+        615.99,
+        398.9
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "backward",
+          "area": 704,
+          "overlap_ext": 0.9972,
+          "overlap_cat": 0.0028
+        }
+      ]
+    },
+    {
+      "frame_number": 18,
+      "filename": "frame_0018.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 131420,
+      "outline_area": 24859,
+      "foreground_area": 156279,
+      "bbox": [
+        134,
+        107,
+        827,
+        542
+      ],
+      "centroid": [
+        617.86,
+        399.91
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "backward",
+          "area": 1409,
+          "overlap_ext": 0.9979,
+          "overlap_cat": 0.0021
+        }
+      ]
+    },
+    {
+      "frame_number": 19,
+      "filename": "frame_0019.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 132290,
+      "outline_area": 24533,
+      "foreground_area": 156823,
+      "bbox": [
+        132,
+        108,
+        832,
+        541
+      ],
+      "centroid": [
+        619.65,
+        400.8
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 20,
+      "filename": "frame_0020.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 132623,
+      "outline_area": 25038,
+      "foreground_area": 157661,
+      "bbox": [
+        131,
+        110,
+        835,
+        539
+      ],
+      "centroid": [
+        621.46,
+        401.72
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 21,
+      "filename": "frame_0021.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 133324,
+      "outline_area": 24885,
+      "foreground_area": 158209,
+      "bbox": [
+        130,
+        110,
+        838,
+        539
+      ],
+      "centroid": [
+        623.37,
+        402.57
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 22,
+      "filename": "frame_0022.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 133586,
+      "outline_area": 25324,
+      "foreground_area": 158910,
+      "bbox": [
+        130,
+        111,
+        841,
+        538
+      ],
+      "centroid": [
+        625.11,
+        403.32
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 23,
+      "filename": "frame_0023.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 134241,
+      "outline_area": 25111,
+      "foreground_area": 159352,
+      "bbox": [
+        130,
+        112,
+        843,
+        537
+      ],
+      "centroid": [
+        626.78,
+        403.94
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 24,
+      "filename": "frame_0024.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 133744,
+      "outline_area": 25786,
+      "foreground_area": 159530,
+      "bbox": [
+        130,
+        114,
+        845,
+        535
+      ],
+      "centroid": [
+        629.08,
+        404.81
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 25,
+      "filename": "frame_0025.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 133384,
+      "outline_area": 25497,
+      "foreground_area": 158881,
+      "bbox": [
+        130,
+        118,
+        846,
+        531
+      ],
+      "centroid": [
+        632.09,
+        405.68
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 26,
+      "filename": "frame_0026.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 132341,
+      "outline_area": 25923,
+      "foreground_area": 158264,
+      "bbox": [
+        130,
+        121,
+        849,
+        528
+      ],
+      "centroid": [
+        635.06,
+        406.53
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 27,
+      "filename": "frame_0027.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 131587,
+      "outline_area": 25563,
+      "foreground_area": 157150,
+      "bbox": [
+        131,
+        124,
+        849,
+        525
+      ],
+      "centroid": [
+        637.94,
+        407.3
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 28,
+      "filename": "frame_0028.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 130237,
+      "outline_area": 25959,
+      "foreground_area": 156196,
+      "bbox": [
+        132,
+        127,
+        850,
+        522
+      ],
+      "centroid": [
+        640.1,
+        407.87
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 29,
+      "filename": "frame_0029.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 129508,
+      "outline_area": 25592,
+      "foreground_area": 155100,
+      "bbox": [
+        133,
+        128,
+        850,
+        521
+      ],
+      "centroid": [
+        642.18,
+        408.24
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 30,
+      "filename": "frame_0030.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 128852,
+      "outline_area": 25541,
+      "foreground_area": 154393,
+      "bbox": [
+        135,
+        128,
+        850,
+        521
+      ],
+      "centroid": [
+        644.61,
+        408.34
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 31,
+      "filename": "frame_0031.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127265,
+      "outline_area": 24667,
+      "foreground_area": 151932,
+      "bbox": [
+        136,
+        127,
+        850,
+        522
+      ],
+      "centroid": [
+        648.72,
+        406.35
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 32,
+      "filename": "frame_0032.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 124977,
+      "outline_area": 25021,
+      "foreground_area": 149998,
+      "bbox": [
+        138,
+        126,
+        849,
+        523
+      ],
+      "centroid": [
+        652.22,
+        404.67
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 33,
+      "filename": "frame_0033.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 124442,
+      "outline_area": 24208,
+      "foreground_area": 148650,
+      "bbox": [
+        139,
+        124,
+        848,
+        525
+      ],
+      "centroid": [
+        654.76,
+        404.1
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 34,
+      "filename": "frame_0034.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 124934,
+      "outline_area": 24104,
+      "foreground_area": 149038,
+      "bbox": [
+        141,
+        123,
+        846,
+        526
+      ],
+      "centroid": [
+        655.87,
+        405.36
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 35,
+      "filename": "frame_0035.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126075,
+      "outline_area": 23914,
+      "foreground_area": 149989,
+      "bbox": [
+        142,
+        121,
+        846,
+        528
+      ],
+      "centroid": [
+        655.95,
+        407.46
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 36,
+      "filename": "frame_0036.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126594,
+      "outline_area": 24289,
+      "foreground_area": 150883,
+      "bbox": [
+        142,
+        119,
+        847,
+        530
+      ],
+      "centroid": [
+        655.75,
+        409.31
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 37,
+      "filename": "frame_0037.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126900,
+      "outline_area": 24164,
+      "foreground_area": 151064,
+      "bbox": [
+        142,
+        118,
+        846,
+        531
+      ],
+      "centroid": [
+        655.5,
+        410.99
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 38,
+      "filename": "frame_0038.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126788,
+      "outline_area": 24305,
+      "foreground_area": 151093,
+      "bbox": [
+        142,
+        117,
+        845,
+        532
+      ],
+      "centroid": [
+        655.05,
+        412.47
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 39,
+      "filename": "frame_0039.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126920,
+      "outline_area": 24013,
+      "foreground_area": 150933,
+      "bbox": [
+        140,
+        116,
+        845,
+        533
+      ],
+      "centroid": [
+        653.95,
+        414.1
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 40,
+      "filename": "frame_0040.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126810,
+      "outline_area": 24389,
+      "foreground_area": 151199,
+      "bbox": [
+        138,
+        115,
+        845,
+        534
+      ],
+      "centroid": [
+        652.42,
+        416.03
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 41,
+      "filename": "frame_0041.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126827,
+      "outline_area": 24527,
+      "foreground_area": 151354,
+      "bbox": [
+        135,
+        115,
+        845,
+        534
+      ],
+      "centroid": [
+        650.94,
+        418.38
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 42,
+      "filename": "frame_0042.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127016,
+      "outline_area": 24732,
+      "foreground_area": 151748,
+      "bbox": [
+        131,
+        114,
+        846,
+        535
+      ],
+      "centroid": [
+        649.61,
+        420.94
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 43,
+      "filename": "frame_0043.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127523,
+      "outline_area": 24457,
+      "foreground_area": 151980,
+      "bbox": [
+        128,
+        113,
+        846,
+        536
+      ],
+      "centroid": [
+        648.49,
+        423.73
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 44,
+      "filename": "frame_0044.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127343,
+      "outline_area": 24860,
+      "foreground_area": 152203,
+      "bbox": [
+        125,
+        113,
+        846,
+        536
+      ],
+      "centroid": [
+        647.03,
+        426.56
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 45,
+      "filename": "frame_0045.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127476,
+      "outline_area": 24734,
+      "foreground_area": 152210,
+      "bbox": [
+        123,
+        112,
+        844,
+        537
+      ],
+      "centroid": [
+        645.26,
+        429.64
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 46,
+      "filename": "frame_0046.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127324,
+      "outline_area": 24929,
+      "foreground_area": 152253,
+      "bbox": [
+        124,
+        112,
+        840,
+        537
+      ],
+      "centroid": [
+        643.86,
+        432.7
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 47,
+      "filename": "frame_0047.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127418,
+      "outline_area": 24586,
+      "foreground_area": 152004,
+      "bbox": [
+        127,
+        111,
+        833,
+        538
+      ],
+      "centroid": [
+        642.76,
+        435.5
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 48,
+      "filename": "frame_0048.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126811,
+      "outline_area": 25057,
+      "foreground_area": 151868,
+      "bbox": [
+        133,
+        110,
+        823,
+        548
+      ],
+      "centroid": [
+        642.1,
+        437.88
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 49,
+      "filename": "frame_0049.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126566,
+      "outline_area": 24601,
+      "foreground_area": 151167,
+      "bbox": [
+        144,
+        108,
+        807,
+        563
+      ],
+      "centroid": [
+        641.68,
+        439.68
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 50,
+      "filename": "frame_0050.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 125964,
+      "outline_area": 24343,
+      "foreground_area": 150307,
+      "bbox": [
+        161,
+        106,
+        785,
+        578
+      ],
+      "centroid": [
+        642.14,
+        440.17
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 51,
+      "filename": "frame_0051.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 125953,
+      "outline_area": 23659,
+      "foreground_area": 149612,
+      "bbox": [
+        185,
+        102,
+        755,
+        598
+      ],
+      "centroid": [
+        642.64,
+        439.96
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 52,
+      "filename": "frame_0052.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 125203,
+      "outline_area": 23813,
+      "foreground_area": 149016,
+      "bbox": [
+        218,
+        98,
+        717,
+        620
+      ],
+      "centroid": [
+        644.01,
+        439.06
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 53,
+      "filename": "frame_0053.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 124119,
+      "outline_area": 22569,
+      "foreground_area": 146688,
+      "bbox": [
+        262,
+        95,
+        669,
+        625
+      ],
+      "centroid": [
+        649.13,
+        434.98
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 54,
+      "filename": "frame_0054.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 122522,
+      "outline_area": 22248,
+      "foreground_area": 144770,
+      "bbox": [
+        321,
+        92,
+        606,
+        628
+      ],
+      "centroid": [
+        653.0,
+        430.96
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 55,
+      "filename": "frame_0055.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 122420,
+      "outline_area": 21747,
+      "foreground_area": 144167,
+      "bbox": [
+        379,
+        89,
+        545,
+        631
+      ],
+      "centroid": [
+        653.46,
+        429.35
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 56,
+      "filename": "frame_0056.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 122615,
+      "outline_area": 22168,
+      "foreground_area": 144783,
+      "bbox": [
+        384,
+        86,
+        537,
+        634
+      ],
+      "centroid": [
+        652.15,
+        429.68
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 856,
+          "overlap_ext": 0.9965,
+          "overlap_cat": 0.0035
+        }
+      ]
+    },
+    {
+      "frame_number": 57,
+      "filename": "frame_0057.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 123491,
+      "outline_area": 22119,
+      "foreground_area": 145610,
+      "bbox": [
+        388,
+        83,
+        529,
+        637
+      ],
+      "centroid": [
+        650.34,
+        430.9
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 348,
+          "overlap_ext": 0.9914,
+          "overlap_cat": 0.0086
+        }
+      ]
+    },
+    {
+      "frame_number": 58,
+      "filename": "frame_0058.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 124406,
+      "outline_area": 22480,
+      "foreground_area": 146886,
+      "bbox": [
+        391,
+        81,
+        523,
+        639
+      ],
+      "centroid": [
+        648.71,
+        432.62
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 59,
+      "filename": "frame_0059.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 125560,
+      "outline_area": 22512,
+      "foreground_area": 148072,
+      "bbox": [
+        394,
+        79,
+        518,
+        641
+      ],
+      "centroid": [
+        647.67,
+        434.14
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 60,
+      "filename": "frame_0060.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126516,
+      "outline_area": 23351,
+      "foreground_area": 149867,
+      "bbox": [
+        396,
+        76,
+        513,
+        644
+      ],
+      "centroid": [
+        647.35,
+        435.86
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": true,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 261,
+          "overlap_ext": 1.0,
+          "overlap_cat": 0.0
+        }
+      ]
+    },
+    {
+      "frame_number": 61,
+      "filename": "frame_0061.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127425,
+      "outline_area": 23277,
+      "foreground_area": 150702,
+      "bbox": [
+        399,
+        75,
+        508,
+        633
+      ],
+      "centroid": [
+        647.72,
+        436.16
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 62,
+      "filename": "frame_0062.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127702,
+      "outline_area": 22834,
+      "foreground_area": 150536,
+      "bbox": [
+        400,
+        74,
+        506,
+        614
+      ],
+      "centroid": [
+        648.88,
+        434.67
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": []
+    },
+    {
+      "frame_number": 63,
+      "filename": "frame_0063.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127550,
+      "outline_area": 22196,
+      "foreground_area": 149746,
+      "bbox": [
+        401,
+        73,
+        504,
+        608
+      ],
+      "centroid": [
+        649.63,
+        432.85
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 7225,
+          "overlap_ext": 0.9909,
+          "overlap_cat": 0.0091
+        }
+      ]
+    },
+    {
+      "frame_number": 64,
+      "filename": "frame_0064.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126834,
+      "outline_area": 22238,
+      "foreground_area": 149072,
+      "bbox": [
+        402,
+        73,
+        502,
+        607
+      ],
+      "centroid": [
+        649.81,
+        431.44
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 6797,
+          "overlap_ext": 0.9984,
+          "overlap_cat": 0.0016
+        }
+      ]
+    },
+    {
+      "frame_number": 65,
+      "filename": "frame_0065.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126839,
+      "outline_area": 22070,
+      "foreground_area": 148909,
+      "bbox": [
+        402,
+        73,
+        502,
+        606
+      ],
+      "centroid": [
+        649.73,
+        431.19
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 6559,
+          "overlap_ext": 0.9977,
+          "overlap_cat": 0.0023
+        }
+      ]
+    },
+    {
+      "frame_number": 66,
+      "filename": "frame_0066.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126727,
+      "outline_area": 22296,
+      "foreground_area": 149023,
+      "bbox": [
+        402,
+        73,
+        502,
+        607
+      ],
+      "centroid": [
+        649.71,
+        431.29
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 6369,
+          "overlap_ext": 0.9991,
+          "overlap_cat": 0.0009
+        }
+      ]
+    },
+    {
+      "frame_number": 67,
+      "filename": "frame_0067.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 126941,
+      "outline_area": 22197,
+      "foreground_area": 149138,
+      "bbox": [
+        402,
+        73,
+        502,
+        607
+      ],
+      "centroid": [
+        649.66,
+        431.46
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 6210,
+          "overlap_ext": 0.9982,
+          "overlap_cat": 0.0018
+        }
+      ]
+    },
+    {
+      "frame_number": 68,
+      "filename": "frame_0068.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127091,
+      "outline_area": 22345,
+      "foreground_area": 149436,
+      "bbox": [
+        402,
+        73,
+        502,
+        607
+      ],
+      "centroid": [
+        649.65,
+        431.81
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 5996,
+          "overlap_ext": 0.9998,
+          "overlap_cat": 0.0002
+        }
+      ]
+    },
+    {
+      "frame_number": 69,
+      "filename": "frame_0069.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127426,
+      "outline_area": 22275,
+      "foreground_area": 149701,
+      "bbox": [
+        402,
+        73,
+        502,
+        607
+      ],
+      "centroid": [
+        649.68,
+        432.13
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 5795,
+          "overlap_ext": 0.9979,
+          "overlap_cat": 0.0021
+        }
+      ]
+    },
+    {
+      "frame_number": 70,
+      "filename": "frame_0070.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127680,
+      "outline_area": 22359,
+      "foreground_area": 150039,
+      "bbox": [
+        402,
+        73,
+        502,
+        608
+      ],
+      "centroid": [
+        649.68,
+        432.57
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 5619,
+          "overlap_ext": 0.9968,
+          "overlap_cat": 0.0032
+        }
+      ]
+    },
+    {
+      "frame_number": 71,
+      "filename": "frame_0071.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127999,
+      "outline_area": 22270,
+      "foreground_area": 150269,
+      "bbox": [
+        402,
+        73,
+        502,
+        608
+      ],
+      "centroid": [
+        649.69,
+        432.9
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 5532,
+          "overlap_ext": 0.998,
+          "overlap_cat": 0.002
+        }
+      ]
+    },
+    {
+      "frame_number": 72,
+      "filename": "frame_0072.png",
+      "segmented": true,
+      "failure_reasons": [],
+      "body_area": 127939,
+      "outline_area": 22552,
+      "foreground_area": 150491,
+      "bbox": [
+        402,
+        73,
+        502,
+        609
+      ],
+      "centroid": [
+        649.66,
+        433.19
+      ],
+      "repair": {
+        "kernel_size": 3,
+        "border_bridged": false,
+        "endpoint_bridged": false
+      },
+      "air_pockets_removed": [
+        {
+          "direction": "forward",
+          "area": 5546,
+          "overlap_ext": 0.9937,
+          "overlap_cat": 0.0063
+        }
+      ]
+    }
+  ]
+}

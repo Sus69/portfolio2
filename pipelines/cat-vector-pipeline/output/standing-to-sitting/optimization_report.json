@@ -1,0 +1,586 @@
+{
+  "total_frames": 72,
+  "optimized_frames": 72,
+  "failed_frames": [],
+  "total_bytes_before": 3162341,
+  "total_bytes_after": 1898570,
+  "overall_reduction_pct": 39.96,
+  "frames": [
+    {
+      "frame_number": 1,
+      "filename": "frame_0001.svg",
+      "optimized": true,
+      "bytes_before": 44673,
+      "bytes_after": 26428,
+      "reduction_pct": 40.84
+    },
+    {
+      "frame_number": 2,
+      "filename": "frame_0002.svg",
+      "optimized": true,
+      "bytes_before": 43679,
+      "bytes_after": 26039,
+      "reduction_pct": 40.39
+    },
+    {
+      "frame_number": 3,
+      "filename": "frame_0003.svg",
+      "optimized": true,
+      "bytes_before": 44407,
+      "bytes_after": 26466,
+      "reduction_pct": 40.4
+    },
+    {
+      "frame_number": 4,
+      "filename": "frame_0004.svg",
+      "optimized": true,
+      "bytes_before": 44169,
+      "bytes_after": 26307,
+      "reduction_pct": 40.44
+    },
+    {
+      "frame_number": 5,
+      "filename": "frame_0005.svg",
+      "optimized": true,
+      "bytes_before": 44462,
+      "bytes_after": 26416,
+      "reduction_pct": 40.59
+    },
+    {
+      "frame_number": 6,
+      "filename": "frame_0006.svg",
+      "optimized": true,
+      "bytes_before": 43832,
+      "bytes_after": 26144,
+      "reduction_pct": 40.35
+    },
+    {
+      "frame_number": 7,
+      "filename": "frame_0007.svg",
+      "optimized": true,
+      "bytes_before": 44308,
+      "bytes_after": 26234,
+      "reduction_pct": 40.79
+    },
+    {
+      "frame_number": 8,
+      "filename": "frame_0008.svg",
+      "optimized": true,
+      "bytes_before": 44392,
+      "bytes_after": 26251,
+      "reduction_pct": 40.87
+    },
+    {
+      "frame_number": 9,
+      "filename": "frame_0009.svg",
+      "optimized": true,
+      "bytes_before": 44587,
+      "bytes_after": 26464,
+      "reduction_pct": 40.65
+    },
+    {
+      "frame_number": 10,
+      "filename": "frame_0010.svg",
+      "optimized": true,
+      "bytes_before": 44951,
+      "bytes_after": 26603,
+      "reduction_pct": 40.82
+    },
+    {
+      "frame_number": 11,
+      "filename": "frame_0011.svg",
+      "optimized": true,
+      "bytes_before": 44756,
+      "bytes_after": 26431,
+      "reduction_pct": 40.94
+    },
+    {
+      "frame_number": 12,
+      "filename": "frame_0012.svg",
+      "optimized": true,
+      "bytes_before": 42947,
+      "bytes_after": 25477,
+      "reduction_pct": 40.68
+    },
+    {
+      "frame_number": 13,
+      "filename": "frame_0013.svg",
+      "optimized": true,
+      "bytes_before": 43525,
+      "bytes_after": 25859,
+      "reduction_pct": 40.59
+    },
+    {
+      "frame_number": 14,
+      "filename": "frame_0014.svg",
+      "optimized": true,
+      "bytes_before": 44212,
+      "bytes_after": 25909,
+      "reduction_pct": 41.4
+    },
+    {
+      "frame_number": 15,
+      "filename": "frame_0015.svg",
+      "optimized": true,
+      "bytes_before": 45752,
+      "bytes_after": 26954,
+      "reduction_pct": 41.09
+    },
+    {
+      "frame_number": 16,
+      "filename": "frame_0016.svg",
+      "optimized": true,
+      "bytes_before": 47181,
+      "bytes_after": 27786,
+      "reduction_pct": 41.11
+    },
+    {
+      "frame_number": 17,
+      "filename": "frame_0017.svg",
+      "optimized": true,
+      "bytes_before": 47729,
+      "bytes_after": 28436,
+      "reduction_pct": 40.42
+    },
+    {
+      "frame_number": 18,
+      "filename": "frame_0018.svg",
+      "optimized": true,
+      "bytes_before": 47310,
+      "bytes_after": 28283,
+      "reduction_pct": 40.22
+    },
+    {
+      "frame_number": 19,
+      "filename": "frame_0019.svg",
+      "optimized": true,
+      "bytes_before": 47699,
+      "bytes_after": 28474,
+      "reduction_pct": 40.3
+    },
+    {
+      "frame_number": 20,
+      "filename": "frame_0020.svg",
+      "optimized": true,
+      "bytes_before": 45850,
+      "bytes_after": 27396,
+      "reduction_pct": 40.25
+    },
+    {
+      "frame_number": 21,
+      "filename": "frame_0021.svg",
+      "optimized": true,
+      "bytes_before": 45892,
+      "bytes_after": 27737,
+      "reduction_pct": 39.56
+    },
+    {
+      "frame_number": 22,
+      "filename": "frame_0022.svg",
+      "optimized": true,
+      "bytes_before": 48988,
+      "bytes_after": 29313,
+      "reduction_pct": 40.16
+    },
+    {
+      "frame_number": 23,
+      "filename": "frame_0023.svg",
+      "optimized": true,
+      "bytes_before": 48736,
+      "bytes_after": 28888,
+      "reduction_pct": 40.73
+    },
+    {
+      "frame_number": 24,
+      "filename": "frame_0024.svg",
+      "optimized": true,
+      "bytes_before": 46790,
+      "bytes_after": 27957,
+      "reduction_pct": 40.25
+    },
+    {
+      "frame_number": 25,
+      "filename": "frame_0025.svg",
+      "optimized": true,
+      "bytes_before": 47364,
+      "bytes_after": 28219,
+      "reduction_pct": 40.42
+    },
+    {
+      "frame_number": 26,
+      "filename": "frame_0026.svg",
+      "optimized": true,
+      "bytes_before": 48777,
+      "bytes_after": 28683,
+      "reduction_pct": 41.2
+    },
+    {
+      "frame_number": 27,
+      "filename": "frame_0027.svg",
+      "optimized": true,
+      "bytes_before": 48371,
+      "bytes_after": 28914,
+      "reduction_pct": 40.22
+    },
+    {
+      "frame_number": 28,
+      "filename": "frame_0028.svg",
+      "optimized": true,
+      "bytes_before": 48809,
+      "bytes_after": 29356,
+      "reduction_pct": 39.86
+    },
+    {
+      "frame_number": 29,
+      "filename": "frame_0029.svg",
+      "optimized": true,
+      "bytes_before": 48972,
+      "bytes_after": 29147,
+      "reduction_pct": 40.48
+    },
+    {
+      "frame_number": 30,
+      "filename": "frame_0030.svg",
+      "optimized": true,
+      "bytes_before": 48186,
+      "bytes_after": 28632,
+      "reduction_pct": 40.58
+    },
+    {
+      "frame_number": 31,
+      "filename": "frame_0031.svg",
+      "optimized": true,
+      "bytes_before": 44910,
+      "bytes_after": 27099,
+      "reduction_pct": 39.66
+    },
+    {
+      "frame_number": 32,
+      "filename": "frame_0032.svg",
+      "optimized": true,
+      "bytes_before": 46298,
+      "bytes_after": 27744,
+      "reduction_pct": 40.08
+    },
+    {
+      "frame_number": 33,
+      "filename": "frame_0033.svg",
+      "optimized": true,
+      "bytes_before": 45739,
+      "bytes_after": 27270,
+      "reduction_pct": 40.38
+    },
+    {
+      "frame_number": 34,
+      "filename": "frame_0034.svg",
+      "optimized": true,
+      "bytes_before": 44547,
+      "bytes_after": 26657,
+      "reduction_pct": 40.16
+    },
+    {
+      "frame_number": 35,
+      "filename": "frame_0035.svg",
+      "optimized": true,
+      "bytes_before": 46353,
+      "bytes_after": 27710,
+      "reduction_pct": 40.22
+    },
+    {
+      "frame_number": 36,
+      "filename": "frame_0036.svg",
+      "optimized": true,
+      "bytes_before": 45974,
+      "bytes_after": 27521,
+      "reduction_pct": 40.14
+    },
+    {
+      "frame_number": 37,
+      "filename": "frame_0037.svg",
+      "optimized": true,
+      "bytes_before": 43622,
+      "bytes_after": 26050,
+      "reduction_pct": 40.28
+    },
+    {
+      "frame_number": 38,
+      "filename": "frame_0038.svg",
+      "optimized": true,
+      "bytes_before": 43064,
+      "bytes_after": 25987,
+      "reduction_pct": 39.65
+    },
+    {
+      "frame_number": 39,
+      "filename": "frame_0039.svg",
+      "optimized": true,
+      "bytes_before": 44925,
+      "bytes_after": 26977,
+      "reduction_pct": 39.95
+    },
+    {
+      "frame_number": 40,
+      "filename": "frame_0040.svg",
+      "optimized": true,
+      "bytes_before": 44322,
+      "bytes_after": 26765,
+      "reduction_pct": 39.61
+    },
+    {
+      "frame_number": 41,
+      "filename": "frame_0041.svg",
+      "optimized": true,
+      "bytes_before": 44468,
+      "bytes_after": 27079,
+      "reduction_pct": 39.1
+    },
+    {
+      "frame_number": 42,
+      "filename": "frame_0042.svg",
+      "optimized": true,
+      "bytes_before": 46355,
+      "bytes_after": 27996,
+      "reduction_pct": 39.61
+    },
+    {
+      "frame_number": 43,
+      "filename": "frame_0043.svg",
+      "optimized": true,
+      "bytes_before": 46832,
+      "bytes_after": 28104,
+      "reduction_pct": 39.99
+    },
+    {
+      "frame_number": 44,
+      "filename": "frame_0044.svg",
+      "optimized": true,
+      "bytes_before": 48566,
+      "bytes_after": 28784,
+      "reduction_pct": 40.73
+    },
+    {
+      "frame_number": 45,
+      "filename": "frame_0045.svg",
+      "optimized": true,
+      "bytes_before": 48173,
+      "bytes_after": 28827,
+      "reduction_pct": 40.16
+    },
+    {
+      "frame_number": 46,
+      "filename": "frame_0046.svg",
+      "optimized": true,
+      "bytes_before": 49701,
+      "bytes_after": 29404,
+      "reduction_pct": 40.84
+    },
+    {
+      "frame_number": 47,
+      "filename": "frame_0047.svg",
+      "optimized": true,
+      "bytes_before": 51717,
+      "bytes_after": 30468,
+      "reduction_pct": 41.09
+    },
+    {
+      "frame_number": 48,
+      "filename": "frame_0048.svg",
+      "optimized": true,
+      "bytes_before": 46590,
+      "bytes_after": 28150,
+      "reduction_pct": 39.58
+    },
+    {
+      "frame_number": 49,
+      "filename": "frame_0049.svg",
+      "optimized": true,
+      "bytes_before": 47067,
+      "bytes_after": 28166,
+      "reduction_pct": 40.16
+    },
+    {
+      "frame_number": 50,
+      "filename": "frame_0050.svg",
+      "optimized": true,
+      "bytes_before": 45446,
+      "bytes_after": 27392,
+      "reduction_pct": 39.73
+    },
+    {
+      "frame_number": 51,
+      "filename": "frame_0051.svg",
+      "optimized": true,
+      "bytes_before": 48580,
+      "bytes_after": 28666,
+      "reduction_pct": 40.99
+    },
+    {
+      "frame_number": 52,
+      "filename": "frame_0052.svg",
+      "optimized": true,
+      "bytes_before": 44402,
+      "bytes_after": 26424,
+      "reduction_pct": 40.49
+    },
+    {
+      "frame_number": 53,
+      "filename": "frame_0053.svg",
+      "optimized": true,
+      "bytes_before": 43094,
+      "bytes_after": 25891,
+      "reduction_pct": 39.92
+    },
+    {
+      "frame_number": 54,
+      "filename": "frame_0054.svg",
+      "optimized": true,
+      "bytes_before": 40993,
+      "bytes_after": 25099,
+      "reduction_pct": 38.77
+    },
+    {
+      "frame_number": 55,
+      "filename": "frame_0055.svg",
+      "optimized": true,
+      "bytes_before": 41786,
+      "bytes_after": 25615,
+      "reduction_pct": 38.7
+    },
+    {
+      "frame_number": 56,
+      "filename": "frame_0056.svg",
+      "optimized": true,
+      "bytes_before": 40887,
+      "bytes_after": 24920,
+      "reduction_pct": 39.05
+    },
+    {
+      "frame_number": 57,
+      "filename": "frame_0057.svg",
+      "optimized": true,
+      "bytes_before": 40442,
+      "bytes_after": 24556,
+      "reduction_pct": 39.28
+    },
+    {
+      "frame_number": 58,
+      "filename": "frame_0058.svg",
+      "optimized": true,
+      "bytes_before": 40563,
+      "bytes_after": 24511,
+      "reduction_pct": 39.57
+    },
+    {
+      "frame_number": 59,
+      "filename": "frame_0059.svg",
+      "optimized": true,
+      "bytes_before": 39540,
+      "bytes_after": 24245,
+      "reduction_pct": 38.68
+    },
+    {
+      "frame_number": 60,
+      "filename": "frame_0060.svg",
+      "optimized": true,
+      "bytes_before": 38848,
+      "bytes_after": 24022,
+      "reduction_pct": 38.16
+    },
+    {
+      "frame_number": 61,
+      "filename": "frame_0061.svg",
+      "optimized": true,
+      "bytes_before": 37571,
+      "bytes_after": 23255,
+      "reduction_pct": 38.1
+    },
+    {
+      "frame_number": 62,
+      "filename": "frame_0062.svg",
+      "optimized": true,
+      "bytes_before": 34961,
+      "bytes_after": 21826,
+      "reduction_pct": 37.57
+    },
+    {
+      "frame_number": 63,
+      "filename": "frame_0063.svg",
+      "optimized": true,
+      "bytes_before": 36109,
+      "bytes_after": 21949,
+      "reduction_pct": 39.21
+    },
+    {
+      "frame_number": 64,
+      "filename": "frame_0064.svg",
+      "optimized": true,
+      "bytes_before": 35901,
+      "bytes_after": 22038,
+      "reduction_pct": 38.61
+    },
+    {
+      "frame_number": 65,
+      "filename": "frame_0065.svg",
+      "optimized": true,
+      "bytes_before": 36416,
+      "bytes_after": 22365,
+      "reduction_pct": 38.58
+    },
+    {
+      "frame_number": 66,
+      "filename": "frame_0066.svg",
+      "optimized": true,
+      "bytes_before": 35986,
+      "bytes_after": 22315,
+      "reduction_pct": 37.99
+    },
+    {
+      "frame_number": 67,
+      "filename": "frame_0067.svg",
+      "optimized": true,
+      "bytes_before": 36790,
+      "bytes_after": 22553,
+      "reduction_pct": 38.7
+    },
+    {
+      "frame_number": 68,
+      "filename": "frame_0068.svg",
+      "optimized": true,
+      "bytes_before": 36762,
+      "bytes_after": 22595,
+      "reduction_pct": 38.54
+    },
+    {
+      "frame_number": 69,
+      "filename": "frame_0069.svg",
+      "optimized": true,
+      "bytes_before": 36712,
+      "bytes_after": 22614,
+      "reduction_pct": 38.4
+    },
+    {
+      "frame_number": 70,
+      "filename": "frame_0070.svg",
+      "optimized": true,
+      "bytes_before": 37062,
+      "bytes_after": 22752,
+      "reduction_pct": 38.61
+    },
+    {
+      "frame_number": 71,
+      "filename": "frame_0071.svg",
+      "optimized": true,
+      "bytes_before": 37072,
+      "bytes_after": 22718,
+      "reduction_pct": 38.72
+    },
+    {
+      "frame_number": 72,
+      "filename": "frame_0072.svg",
+      "optimized": true,
+      "bytes_before": 35889,
+      "bytes_after": 22288,
+      "reduction_pct": 37.9
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+node_modules/
+output/*/png/
+output/*/masks/
+output/*/transparent/
